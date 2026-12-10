@@ -1,5 +1,7 @@
 # customer-expense-web
 
+[![CI](https://github.com/jxxErick/customer-expense-web/actions/workflows/ci.yml/badge.svg)](https://github.com/jxxErick/customer-expense-web/actions/workflows/ci.yml)
+
 Front-end em Angular para dois back-ends Spring Boot de estudo:
 
 - [customer-api](https://github.com/jxxErick/customer-api) — cadastro de clientes com endereço pelo ViaCEP (porta **8080**)
