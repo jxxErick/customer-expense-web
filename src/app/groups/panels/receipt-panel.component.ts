@@ -89,7 +89,7 @@ type ItemForm = FormGroup<{
                       @if (row.discount > 0) { − {{ row.discount | currency: group().currency }} desc. }
                     </div>
                   </div>
-                  <strong>{{ row.total | currency: group().currency }}</strong>
+                  <strong class="valor">{{ row.total | currency: group().currency }}</strong>
                 </div>
               }
               <dl class="bill-summary">
