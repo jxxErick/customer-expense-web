@@ -12,7 +12,7 @@ Front-end em Angular para dois back-ends Spring Boot de estudo:
 - Angular 18 com **standalone components**, **signals** e o novo control flow (`@if`, `@for`, `@switch`)
 - Reactive Forms · `HttpClient` com interceptor funcional · rotas com lazy loading
 - CSS próprio (sem biblioteca de componentes), locale `pt-BR` para datas e moeda
-- Visual de **comanda**: cada bloco é uma tira de papel térmico rasgada, só com tinta preta e vermelha (como o papel de duas cores das impressoras de cupom). Fontes [Hanken Grotesk](https://github.com/marcologous/hanken-grotesk) no texto e [Martian Mono](https://github.com/evilmartians/mono) nos títulos e valores, as duas SIL OFL
+- Visual de **comanda**: cada bloco é uma tira de papel térmico rasgada, só com tinta preta e vermelha (como o papel de duas cores das impressoras de cupom). Fontes [Hanken Grotesk](https://fonts.google.com/specimen/Hanken+Grotesk) no texto e [Martian Mono](https://fonts.google.com/specimen/Martian+Mono) nos títulos e valores, as duas SIL OFL
 
 ## Telas
 
