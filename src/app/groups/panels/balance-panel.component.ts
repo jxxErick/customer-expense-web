@@ -19,9 +19,9 @@ import { GroupService } from '../group.service';
             @for (row of balances(); track row.memberId) {
               <tr>
                 <td>{{ row.memberName }}</td>
-                <td>{{ row.paid | currency: group().currency }}</td>
-                <td>{{ row.owed | currency: group().currency }}</td>
-                <td [class.positive]="row.balance > 0" [class.negative]="row.balance < 0">
+                <td class="valor">{{ row.paid | currency: group().currency }}</td>
+                <td class="valor">{{ row.owed | currency: group().currency }}</td>
+                <td class="valor" [class.positive]="row.balance > 0" [class.negative]="row.balance < 0">
                   {{ row.balance | currency: group().currency }}
                 </td>
               </tr>
@@ -41,11 +41,11 @@ import { GroupService } from '../group.service';
         @for (debt of debts(); track debt.from.id + '-' + debt.to.id) {
           <div class="transfer">
             <span><strong>{{ debt.from.name }}</strong> → <strong>{{ debt.to.name }}</strong></span>
-            <span>{{ debt.amount | currency: group().currency }}</span>
+            <span class="valor">{{ debt.amount | currency: group().currency }}</span>
             <button type="button" class="ghost" (click)="settle(debt)">Registrar</button>
           </div>
         } @empty {
-          <p class="empty">Tudo acertado. 🎉</p>
+          <p class="empty">Tudo acertado.</p>
         }
         <p class="muted small">Plano com o menor número de transferências (no máximo n − 1).</p>
       </section>
@@ -56,7 +56,7 @@ import { GroupService } from '../group.service';
       @for (item of settlements(); track item.id) {
         <div class="transfer">
           <span>{{ item.from.name }} pagou {{ item.to.name }}</span>
-          <span>{{ item.amount | currency: group().currency }}</span>
+          <span class="valor">{{ item.amount | currency: group().currency }}</span>
           <span class="muted">{{ item.paidAt | date: 'dd/MM/yyyy' }}</span>
         </div>
       } @empty {

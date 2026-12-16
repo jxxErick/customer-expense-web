@@ -46,10 +46,10 @@ import { CustomerService } from './customer.service';
               </tbody>
             </table>
             <div class="pager">
-              <button type="button" class="ghost" [disabled]="result.page === 0" (click)="go(result.page - 1)">‹</button>
+              <button type="button" class="ghost" [disabled]="result.page === 0" (click)="go(result.page - 1)">Anterior</button>
               <span>Página {{ result.page + 1 }} de {{ result.totalPages }} · {{ result.totalItems }} clientes</span>
               <button type="button" class="ghost" [disabled]="result.page + 1 >= result.totalPages"
-                      (click)="go(result.page + 1)">›</button>
+                      (click)="go(result.page + 1)">Próxima</button>
             </div>
           }
         } @else {

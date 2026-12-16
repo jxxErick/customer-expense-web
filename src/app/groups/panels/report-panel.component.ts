@@ -38,8 +38,8 @@ import { GroupService } from '../group.service';
               @for (row of r.members; track row.memberId) {
                 <tr>
                   <td>{{ row.memberName }}</td>
-                  <td>{{ row.paid | currency: group().currency }}</td>
-                  <td>{{ row.consumed | currency: group().currency }}</td>
+                  <td class="valor">{{ row.paid | currency: group().currency }}</td>
+                  <td class="valor">{{ row.consumed | currency: group().currency }}</td>
                   <td>{{ row.percentage | number: '1.0-1' }}%</td>
                 </tr>
               }

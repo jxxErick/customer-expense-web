@@ -30,7 +30,7 @@ import { GroupService } from '../group.service';
               </div>
             </div>
             <div class="expense-side">
-              <strong>{{ expense.amount | currency: group().currency }}</strong>
+              <strong class="valor">{{ expense.amount | currency: group().currency }}</strong>
               <button type="button" class="link danger-text" (click)="remove(expense)">excluir</button>
             </div>
           </div>
